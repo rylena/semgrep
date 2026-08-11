@@ -306,7 +306,7 @@ _scan_options: List[Callable] = [
         "--profile/--no-profile",
         is_flag=True,
         default=False,
-        hidden=True,
+        help="Collect profiling data from semgrep-core via Pyro Caml.",
     ),
     optgroup.option(
         "--matching-explanations",
